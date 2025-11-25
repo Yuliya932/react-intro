@@ -68,3 +68,8 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/d
 ### `npm run build` fails to minify
 
 This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+
+## Project Description
+
+**react-intro**
+Реализуйте проект Чеклист. Он будет представлять собой список запланированных дел. В этот список можно добавлять дела. Можно удалять дела. Можно также помечать дела сделанными, в этом случае их текст должен стать перечеркнутым. Можно также редактировать дела.
